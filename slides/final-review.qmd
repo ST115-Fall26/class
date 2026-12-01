@@ -1,0 +1,106 @@
+---
+title: "Final Review"
+subtitle: ""
+date: "December 1, 2026"
+format: 
+  revealjs:
+    theme: [dark, slides.scss]
+filters: 
+- webr
+editor: 
+  markdown: 
+    wrap: 72
+---
+
+## Checklist {.smaller}
+
+```{r}
+#| echo: false
+#| warning: false
+#| message: false
+
+library(tidyverse)
+library(palmerpenguins)
+library(tidymodels)
+```
+
+-- Please clone your `final-review` project. We will work in this today!
+
+-- I made an announcement about the final exam. Did you see it?
+ 
+-- The Statistics Experience is LIVE (and due tonight)!
+
+-- No Lab (12-1)
+
+-- Final Exam (12-3)
+
+    > 8:30 - 11:00am 
+    > Same classroom
+    
+Project grades by Wednesday (if you followed directions, you did well)
+
+Statistics experience by Wednesday (if you followed directions, you did well)
+    
+## Final Exam 
+
+-- The final exam is cumulative
+
+-- heavy emphasis on testing your ability to articulate/explain coding concepts
+
+-- Similar question types to exam-1
+
+Any questions? 
+
+# Review
+
+## Terms
+
+-- What is R? 
+
+-- What is RStudio?
+
+## Terms
+
+R is a programming language and software environment used for statistical computing, data analysis, and visualization.
+
+RStudio is an Integrated Development Environment (IDE) that provides a user-friendly interface for writing and running R code.
+
+## Terms
+
+![](images/car.png){width="500" height="200" fig-align="center"}
+
+## Terms 
+
+-- Base R
+
+-- Tidyverse 
+
+## Terms
+
+Base R refers to the functions and tools that come with R when you install it.
+
+The tidyverse is a collection of R packages designed to make data science workflows more consistent and intuitive.
+
+What's a package? 
+
+## tidyverse
+
+![](images/tidyverse.png){width="400" height="300" fig-align="left"}
+
+## Terms
+
+-- Function 
+
+-- Argument
+
+## Terms
+
+A function is a piece of code designed to perform a particular operation.
+
+An argument is an input supplied to a function.
+
+```
+round(3.14159, digits = 2)
+```
+
+# review-project

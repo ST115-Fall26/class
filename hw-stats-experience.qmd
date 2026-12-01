@@ -96,7 +96,7 @@ Watch an episode of [Coding Out Loud](https://dukecct.github.io/coding-out-loud/
 
 ### Category 8: Connecting courses (ST120 Content)
 
-**Note: You must get the 120 topic approved by me**. 
+**Note: You must get the 120 topic approved by me**.
 
 In ST-120, you are learning the fundamentals on statistical inference. The goal of this category is to have you connect topics in ST-120 with the code you have learned in ST-115. For this experience, you will need to:
 
@@ -119,7 +119,7 @@ Perhaps you're interested in a Statistics Experience doesn't seem to fit in one 
 
 ## Part 2: Reflect on your experience
 
-Make one slide summarizing and reflecting on your experience. Post an image of the slide in the Statistics experience discussion thread on Canvas.
+Make one slide summarizing and reflecting on your experience. Turn in your poster on Gradescope.
 
 Include the following on your poster-slide:
 
